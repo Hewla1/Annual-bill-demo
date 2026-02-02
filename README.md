@@ -3,4 +3,4 @@
 使用前需要先把支付宝、微信、银行流水导出来，然后放在同一目录下面运行
 
 相关演示视频：
-https://v.douyin.com/uKv8VlEOHQU/ x@S.yG 09/15 eBg:/ 
+https://v.douyin.com/uKv8VlEOHQU/
